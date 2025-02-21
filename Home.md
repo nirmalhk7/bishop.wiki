@@ -1,4 +1,4 @@
-❓# Bishop
+# Bishop
 
 Bishop is a preemptive model personal assistant: it does not have the NLP bells and whistles like popular assistants out there, but it focuses more on understanding how your day would go and predicting where you would go next. 
 
